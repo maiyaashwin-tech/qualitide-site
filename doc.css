@@ -1,0 +1,15 @@
+@font-face{font-family:A;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{background:#fff;color:#0a0a0a;-webkit-text-size-adjust:100%}
+body{font:440 18px/1.5 A,system-ui,sans-serif;letter-spacing:-.008em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px clamp(18px,2vw,34px);background:#ecebe8}
+.logo{display:flex;align-items:center;gap:9px;font-weight:660;font-size:24px;letter-spacing:-.045em;text-decoration:none}.logo svg{width:1.08em;height:1.08em}
+.b{display:inline-flex;align-items:center;min-height:42px;padding:0 20px;border-radius:99px;background:#0a0a0a;color:#fff;text-decoration:none;font-weight:560;font-size:17px;letter-spacing:-.018em}
+main{padding:clamp(44px,8vh,90px) clamp(18px,2vw,34px) 90px;max-width:60rem}
+h1{font-size:clamp(52px,9vw,136px);line-height:.84;font-weight:650;letter-spacing:-.06em;margin-left:-.04em;text-wrap:balance}
+.when{margin-top:22px;font-weight:560}
+h2{margin-top:46px;font-size:clamp(24px,2.3vw,34px);line-height:1;font-weight:650;letter-spacing:-.045em}
+p,ul{margin-top:14px;max-width:42rem}ul{padding-left:1.1em}li+li{margin-top:7px}
+footer{padding:34px clamp(18px,2vw,34px) 40px;background:#ff4a12;font-weight:520}footer p{margin-top:6px}
+:focus-visible{outline:3px solid #1c2bff;outline-offset:3px}

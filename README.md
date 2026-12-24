@@ -1,17 +1,27 @@
 # qualitidestudio.com
 
-The Qualitide website. Static files only, no build step.
+"Motion sold separately." The Qualitide website is a shop wall: every film is a toy in a clear pack, and the cursor that jumps out of the first pack does the rest of the work. Static files only, no libraries, nothing loads from a CDN.
 
-- index.html: the homepage (v9, 10 Dec 2026, the 3D "dive" site; styles and scripts inline). Five films: Huddle Room, Deepdive, Prismkit, Bloomday and the Qualitide film (`studio`). See SITE_README.txt
-- media/: the films (<id>-1080.mp4, <id>-720.mp4, <id>-loop.mp4 for the 3D scene, <id>.jpg posters), site music and favicons; fonts/ and vendor/ (three.js, cannon-es, Lenis) are local copies
-- work.html and web/: the previous site's films page and films, kept so old links keep working
-- work.html: the films page (all samples, filters, lightbox)
-- terms.html, privacy.html: legal pages linked from the footer and the brief form
-- web/: the films (*.mp4) and their posters (*.jpg); reel_m.mp4 is the lighter hero film for phones
-- _headers: caching for the films (Netlify and Cloudflare Pages both read it)
+- `index.html`: the page and its words. `page.css`: the look. `site.js`: everything that moves, and the brief form
+- `films.js`: the films on the wall and the reels in the blister pack
+- `a/`: the drawn things (cards, hook, tape measure) and `a/packs/`: each film's toy
+- `still/`: the pictures of the still page, for visitors who switch motion off or whose computer has no graphics
+- `terms.html`, `privacy.html` (look: `doc.css`), `404.html`, and `work.html`, which sends the address in older emails to the films
+- `fonts/`: Archivo, SIL Open Font License (`fonts/LICENSE.txt`)
+- `_headers` is read by Netlify and Cloudflare Pages only
 
-Hosting: build command empty, output / publish directory "/".
-The free storyboard form posts to the intake Apps Script (INTAKE_URL in index.html). Visitor counts: GoatCounter (cookie-free), code `qualitide`.
-Prices must match `studio/PRICES.md` in qualitide-intake (monthly: 4 = $900, 6 = $1,290, 8 = $1,640, +$190 a reel up to 24; reels up to 20 s).
+## Add a film
 
-Unzipping: the site comes in 5 zips. Unzip all of them into the same folder (say "yes" to merging the web folder); you then have index.html plus web/ with 11 films and 11 posters.
+1. `films/<id>.mp4` (720p), `films/<id>-loop.mp4` (a few silent seconds for the card), `posters/<id>.jpg`. `films/<id>-1080.mp4` is optional and plays on big sharp screens
+2. One line in `films.js`: id, title, kind, card colour, ink colour. The card prints itself. Leave `toy` out and the pack gets the standard toy in the film's colour. `line` replaces the words "Launch film" at the bottom right of the card
+3. The last hook always holds the empty pack "Yours", and the yellow sign "This hook is free. So is the storyboard." takes the hooks between it and the last film. Both lead to the brief, need no line, and move along by themselves when films are added
+
+## Add a reel
+
+`reels/<name>.mp4` and `reels/<name>.jpg`, then replace one of the eight lines in `REELS`.
+
+## Rules
+
+The brief form posts to the intake Apps Script (`INTAKE_URL` in `index.html`). Visitor counts: GoatCounter, no cookies. Prices and delivery times must match `studio/PRICES.md` in qualitide-intake: a launch film of 90 seconds is $2,000, monthly motion is $4,000 a month for 8 reels, and everything is ready 72 hours after the storyboard is approved.
+
+The music in the films is licensed. Reply Nobody plays with voice and sound effects only, because its own cut uses a released song.
