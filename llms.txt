@@ -1,0 +1,47 @@
+# Qualitide Studio
+
+> A motion graphics studio in Bengaluru, India, led by its founder Ashwin Maiya, working worldwide. It makes launch films, monthly motion graphics reels and creative films, for companies and for anyone else with an idea. The first storyboard is free and arrives within 24 hours.
+
+## What it sells
+
+- [Launch film](https://qualitidestudio.com/launch-films/): one product launch or explainer video, in 16:9 and 9:16, at a fixed price: up to 30 seconds $1,200, up to 45 seconds $1,600, up to 60 seconds $2,000, up to 75 seconds $2,400, up to 90 seconds $2,800. Every further film in the same look costs $200 less. Ready 72 hours after the storyboard is approved, the first payment is in and the files have arrived.
+- [Monthly motion](https://qualitidestudio.com/monthly-motion/): vertical motion graphics reels, up to 40 seconds each, script and voice included: 4 a month for $2,400, 8 a month for $4,000, 12 a month for $5,700. A trial of 2 reels is $900 and comes off the first month. Ordered with a launch film, the first month is $400 less. Pause or cancel before the next bill.
+- [Creative films](https://qualitidestudio.com/creative-films/): custom animated films for anyone, from $700, with the exact price on the free storyboard.
+- [Prices](https://qualitidestudio.com/pricing/): these prices next to what five other studios publish.
+
+## Films
+
+- [Koido](https://qualitidestudio.com/films/koido/): a launch video for a to-do app, 43 seconds. Every task is a koi, and every big word is part of the scenery: a cloud, a block of ice, water, pool floats. Nobody explains the interface. You see 64 fish, and then you see one. Good for: To-do and productivity apps in a crowded market. It sells one idea, do one thing at a time, instead of a list of features. For Koido, a product we made up.
+- [Faceup](https://qualitidestudio.com/films/faceup/): a launch video for a project app, 57 seconds. 84 cards build every shape in the film, from the question mark at the start to the tick at the end. The picture turns at the very moment the answer does. Good for: Project tools, team software and anything with a board. Every card opens like a small page of its own, so a product with many parts stays easy to follow. For Faceup, a product we made up.
+- [Fanal](https://qualitidestudio.com/films/fanal/): a launch video for an AI search tool, 50 seconds. Files are paper butterflies, and search is a beam of light. You understand what the tool does, and nobody has to say AI once. Good for: Search, knowledge and AI tools, where the clever part is invisible. The film shows the moment somebody finds the thing, and that is the moment people pay for. For Fanal, a product we made up.
+- [Bloomday](https://qualitidestudio.com/films/bloomday/): a launch video for a calendar app, 35 seconds. The calendar itself grows. The film has one gesture, one colour and one flower, and the flower turns out to be the logo. Good for: Calendars, planners and wellness apps, and any product with one feature that people should get in a single move. For Bloomday, a product we made up.
+- [Clew](https://qualitidestudio.com/films/clew/): a launch video for an analytics tool, 53 seconds. One thread runs from the first second to the logo. It is the line on the chart, the clue and the name of the product. Good for: Analytics, data and developer tools. It turns a product that is hard to explain into a small detective story, with a real cause at the end. For Clew, a product we made up.
+- [Placket](https://qualitidestudio.com/films/placket/): a launch video for a meeting notes tool, 51 seconds. The whole product is one zip. The noise, the feature and the name all hang on the same pull tab. Good for: Meeting notes, AI note-takers and B2B software. It shows before and after in a single move, so nobody has to imagine the difference. For Placket, a product we made up.
+- [Mild](https://qualitidestudio.com/films/mild/): a launch video for an inbox app, 58 seconds. The weather is the interface. You feel how much is too much before anybody explains the setting. Good for: Inbox, notification and assistant apps. It gives an invisible setting a temperature, so people understand it at once. For Mild, a product we made up.
+- [Softwear](https://qualitidestudio.com/films/softwear/): a 3D brand film about getting dressed, 39 seconds. There is no product in it, only clothes. The trousers are cut from the sea, the jacket from the sky, and nobody is inside. Good for: A brand film, or anybody who sells something you can’t photograph. Our own brand film.
+- [Space](https://qualitidestudio.com/films/space/): a concept film for a mindfulness app, 56 seconds. The hero is a worry with fur, and the set is a keyboard. The name only arrives in the last second. Good for: Wellness and habit apps, and brands that want a character people remember. An unofficial idea for Headspace, not made with or for them.
+- [Reply Nobody](https://qualitidestudio.com/films/reply-nobody/): a concept film for an email app, 41 seconds. The whole film takes one word literally. Nobody listens, so Nobody turns out to be somebody, with round glasses. Good for: Messaging and work tools, and brands that are allowed to be funny. An unofficial idea for Gmail, not made with or for them.
+- [All One](https://qualitidestudio.com/films/all-one/): a concept film for a group chat app, 29 seconds. You never see the product. An orange and the lit rooms inside it do the talking. Good for: Communities, chat apps and anything that is about people being together. An unofficial idea for Discord, not made with or for them.
+- [Slotted](https://qualitidestudio.com/films/slotted/): a launch video for a scheduling app, 24 seconds. Six calendars become one wall, and a single pink block finds the gap. The whole story takes 24 seconds. Good for: Scheduling and booking apps, and any product that saves time. For Slotted, a product we made up.
+- [Coinvale](https://qualitidestudio.com/films/coinvale/): a launch video for a payments app, 25 seconds. One coin plays every part: the money, the sunrise, the key and the logo. Good for: Payments, payroll and finance apps, where the promise is a date and a number. For Coinvale, a product we made up.
+- [Pingless](https://qualitidestudio.com/films/pingless/): a launch video for a notifications app, 24 seconds. It starts as loud as your phone and ends in silence, with one yellow bell under glass. Good for: Focus and notification apps, and any product whose result is less of something. For Pingless, a product we made up.
+
+## Reels
+
+They play on [the monthly motion page](https://qualitidestudio.com/monthly-motion/). The apps in them are made up.
+
+- Goldfish: They say a goldfish forgets you in three seconds. This one got hired for its memory. A goldfish makes the pitch. What you tell him grows on him as a scale. For AI assistants and anything that remembers.
+- Umbrella: “Hat on a stick, for rain.” An app finds the word for it. It plays on the tip of her tongue, where the lost word is waiting. For language, writing and search apps.
+- Pillow talk: The shop and the warehouse have shared a bed for nine years. An app gets them talking. The shop and the warehouse are a married couple with computers for heads. For online shops and the tools behind them.
+- Yep: He says yes to everything. An app reads the terms before he nods. The man who says yes to everything is a nodding dashboard figure. For privacy, legal and AI reading tools.
+- Kevin: A punching bag works in customer support. An app takes the shouting out. The support agent is a punching bag with a headset and a name tag. For customer support and help desks.
+- Leaving since 1979: The man on the exit sign has been leaving for 47 years. At six, a whole office goes with him. The hero is the man on the exit sign. For calendar, focus and work-life apps.
+- Almost: Half a room, painted four years ago. An app gives her the next ten minutes of it. The half-painted wall is also the progress bar. For habit and hobby apps.
+- Remind me tomorrow: One small click, every day for three years. It turns into a cathedral. Every click on “Remind me tomorrow” is a brick. It takes 1,096. For software updates, and brands that can laugh about them.
+
+## Contact
+
+- team@qualitidestudio.com
+- [Book 15 minutes](https://calendar.app.google/6aXCjzP3VbN91VLi9)
+- [YouTube](https://www.youtube.com/@qualitidestudio)
+- [Terms](https://qualitidestudio.com/terms.html)
