@@ -8,6 +8,7 @@
 - `a/`: the drawn things (cards, hook, tape measure) and `a/packs/`: each film's toy
 - `still/`: the pictures of the still page, for visitors who switch motion off or whose computer has no graphics
 - `launch-films/`, `monthly-motion/`, `creative-films/`, `pricing/`, `films/` and one page for every film: the shelf pages, for people who come from a search. Look: `shelf.css`. Form and previews: `shelf.js`. Printed by `tools/build.mjs`, never edited by hand
+- `board/`: the storyboard on the launch page. `faceup-<n>.webp` is the drawing, `faceup-<n>.mp4` the same seconds of the finished film behind it. The words are in `board` in `tools/content.mjs`
 - `sitemap.xml`, `robots.txt`, `llms.txt`: printed too. `og/`: the pictures that show when a page is shared
 - `terms.html`, `privacy.html` (look: `doc.css`), `404.html`, and `work.html`, which sends the address in older emails to the films
 - `fonts/`: Archivo, SIL Open Font License (`fonts/LICENSE.txt`)
