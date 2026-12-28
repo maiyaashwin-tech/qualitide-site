@@ -52,6 +52,8 @@ One page for one question, answered in the first two sentences. Few pages, each 
 
 The line `google-site-verification` in `index.html` proves to Google Search Console that the site is ours. It stays in.
 
+`526dcecf6e4490362c7f1ffb78e48e4e.txt` does the same for Bing and the search engines that share its news (IndexNow; the assistants that search with Bing find us there too). After a change to the pages, `node tools/tell.mjs` tells them which addresses to read again. Google reads the sitemap by itself.
+
 Once a month, from Google Search Console: a page just below the first ten results gets better words, a page that is seen but not clicked gets a new title, a page nobody links to gets two links, two pages with the same question become one, and a question without a page gets one.
 
 Never: swapped or bought links, pages by the hundred, hidden words, invented reviews, clients or numbers, promises about views.
