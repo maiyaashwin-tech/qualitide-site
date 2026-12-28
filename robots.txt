@@ -1,0 +1,5 @@
+# Everybody is welcome, search engines and AI assistants too.
+User-agent: *
+Allow: /
+
+Sitemap: https://qualitidestudio.com/sitemap.xml
