@@ -27,7 +27,7 @@ window.REELS=[
   {id:"yep",title:"Yep.",about:"He says yes to everything. An app reads the terms before he nods.",use:"privacy, legal and AI reading tools",odd:"The man who says yes to everything is a nodding dashboard figure.",color:"#ff3d8b",ink:"#0b0b0b"},
   {id:"kevin",title:"Kevin",about:"A punching bag works in customer support. An app takes the shouting out.",use:"customer support and help desks",odd:"The support agent is a punching bag with a headset and a name tag.",color:"#ffc42e",ink:"#0b0b0b"},
   {id:"leaving-since-1979",title:"Leaving since 1979",about:"The man on the exit sign has been leaving for 47 years. At six, a whole office goes with him.",use:"calendar, focus and work-life apps",odd:"The hero is the man on the exit sign.",color:"#19d160",ink:"#0b0b0b"},
-  {id:"almost",title:"Almost",about:"Half a room, painted four years ago. An app gives her the next ten minutes of it.",use:"habit and hobby apps",odd:"The half-painted wall is also the progress bar.",color:"#2a3fc4",ink:"#ffffff"},
+  {id:"almost",title:"Almost",about:"Half a room, painted four years ago. An app gives her the next ten minutes of it.",use:"habit and hobby apps",odd:"Whatever is unfinished is half photo, half pen drawing.",color:"#2a3fc4",ink:"#ffffff"},
   {id:"remind-me-tomorrow",title:"Remind me tomorrow",about:"One small click, every day for three years. It turns into a cathedral.",use:"software updates, and brands that can laugh about them",odd:"Every click on “Remind me tomorrow” is a brick. It takes 1,096.",color:"#4aa8ff",ink:"#0b0b0b"}
 ];
 // the whole film with its music, a few silent seconds that play by themselves, and the cover
